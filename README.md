@@ -35,16 +35,16 @@ Since April 5, 2022<br>[![wakatime](https://wakatime.com/badge/user/e5c39496-66c
 <!--START_SECTION:waka-->
 
 ```txt
-From: 04 April 2022 - To: 29 November 2026
+From: 04 April 2022 - To: 01 December 2026
 
-Total Time: 4,307 hrs 54 mins
+Total Time: 4,307 hrs 59 mins
 
-C++                           1,267 hrs 19 mins     >>>>>>>------------------   29.42 %
+C++                           1,267 hrs 24 mins     >>>>>>>------------------   29.42 %
 TypeScript                    924 hrs 43 mins       >>>>>--------------------   21.47 %
 Vue.js                        868 hrs 48 mins       >>>>>--------------------   20.17 %
 C/C                           192 hrs 32 mins       >------------------------   04.47 %
 JavaScript                    188 hrs 4 mins        >------------------------   04.37 %
-IDA                           170 hrs 49 mins       >------------------------   03.97 %
+IDA                           170 hrs 50 mins       >------------------------   03.97 %
 Kotlin                        103 hrs 36 mins       >------------------------   02.41 %
 C#                            84 hrs 44 mins        -------------------------   01.97 %
 Dart                          82 hrs 43 mins        -------------------------   01.92 %
