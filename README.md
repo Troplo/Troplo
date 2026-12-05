@@ -35,7 +35,7 @@ Since April 5, 2022<br>[![wakatime](https://wakatime.com/badge/user/e5c39496-66c
 <!--START_SECTION:waka-->
 
 ```txt
-From: 04 April 2022 - To: 03 December 2026
+From: 04 April 2022 - To: 04 December 2026
 
 Total Time: 4,309 hrs 39 mins
 
